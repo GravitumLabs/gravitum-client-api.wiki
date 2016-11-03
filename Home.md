@@ -1,6 +1,6 @@
-Welcome to the gravitum-client-api wiki!
+# Welcome to the gravitum-client-api wiki!
 
-# Welcome to the gravitum wiki page
+Gravitum is a player retention platform for game developers. Please see the pages in this Wiki to integrate the client API with your existing game.
 
 -----------------------------------------------------------------------------------------------------------
 
